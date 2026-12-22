@@ -131,16 +131,8 @@ netlify deploy --prod --dir=dist
 
 ---
 
-## Author & Maintainer
+## Designed & Developed By
 
-Designed, engineered, and deployed by **ABikram Mondal** ([@vairagipanda](https://github.com/vairagipanda))
-
-- **GitHub:** [github.com/vairagipanda](https://github.com/vairagipanda)
-- **Live Project:** [sewakunj.netlify.app](https://sewakunj.netlify.app)
-- **Email:** bikrammondalrr840@gmail.com
-
----
-
-## License
-
-Built for **Sewakunj Eco Stay** — Charkhole, West Bengal. All rights reserved.
+**Abikram Mondal**  
+Website: <https://abikrammondal.com>  
+GitHub: [@vairagipanda](https://github.com/vairagipanda)
