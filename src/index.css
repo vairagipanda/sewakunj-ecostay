@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-parchment-300;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4EDE0;
+    color: #1E211C;
+  }
+
+  body {
+    @apply bg-parchment-100 text-ink-900 font-sans antialiased overflow-x-hidden;
+    background-image:
+      radial-gradient(rgba(161, 75, 37, 0.03) 1px, transparent 0),
+      radial-gradient(rgba(91, 115, 69, 0.03) 1px, transparent 0);
+    background-size: 36px 36px;
+    background-position: 0 0, 18px 18px;
+  }
+
+  h1, h2, h3, .font-display-tight {
+    font-feature-settings: "kern" 1;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #A14B25;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+
+  .display-heading {
+    @apply font-display font-extrabold uppercase tracking-tight leading-[0.95];
+  }
+
+  .pill-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-terracotta-500 text-parchment-50 font-semibold px-6 py-3 shadow-warm hover:bg-terracotta-600 transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .pill-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-parchment-50/90 text-ink-900 border border-ink-700/35 font-semibold px-6 py-3 hover:bg-parchment-50 transition-all duration-200;
+  }
+
+  .ribbon-badge {
+    @apply inline-block bg-terracotta-500 text-parchment-50 font-serif italic text-sm px-5 py-1.5 shadow-sm;
+    clip-path: polygon(3% 0%, 97% 2%, 100% 50%, 96% 98%, 4% 96%, 0% 48%);
+  }
+
+  .organic-card {
+    @apply bg-parchment-50 rounded-2xl border border-parchment-200 shadow-warm;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EBE0CC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8A3E1D;
+  border-radius: 999px;
+  border: 2px solid #EBE0CC;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6F3116;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
